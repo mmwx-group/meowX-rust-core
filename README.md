@@ -1,7 +1,10 @@
-# meowX-rust-core
+# meowX-rust-core（历史版本）
 
-> MeowX 的 Rust 代理内核，[安卓电视版](https://github.com/mmwx-group/meowX-tv) 用的就是它（分支 `feat/android-tv`）。
-> 代码在内部仓库开发，带提交历史导出到这里。问题和建议请提 Issue；PR 我们会看，合并在内部仓库进行。
+**后续开发已迁至 [meowX-core-rs](https://github.com/mmwx-group/meowX-core-rs)。** Android 手机、Android TV、Windows 和 Linux 共用该仓库的客户端内核。
+
+这里保留旧版本的完整提交历史。复现旧版时，请按客户端对应版本的 `core/` 子模块提交或安装包中的源码声明检出。新问题和改动请提交到[新仓库](https://github.com/mmwx-group/meowX-core-rs/issues)。
+
+## 旧版本说明
 
 MeowX 的跨平台 Rust 代理内核（Android / Windows / Linux）。界面在 meowX-android，以子模块方式把本仓库放在它的 `core/` 目录下：Android 打包先跑本仓库的 `build.sh` 出 aar，桌面由界面仓库的 CMake 编译本仓库的动态库、TUN 组件（`meowx-tun`）与 Windows 辅助服务（`meowx-helper`）。以 GPL-3.0 发布，见文末「许可证」。
 
